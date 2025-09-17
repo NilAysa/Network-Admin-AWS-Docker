@@ -1,0 +1,6 @@
+aws_region = "us-east-1"
+vpc_cidr = "10.123.0.0/16"
+private_subnet = "10.123.1.0/24"
+public_subnet = "10.123.2.0/24"
+user_source_ip = "178.77.0.28/32"
+ssh_pubkey = "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQCtwI/ZJdOOhJDaz368mj72w2gFPDM8GO17rMFxjGvIfOf9XZma3gB6eVua3zf+kXFBvEcpUG3T/cMG6d4XeupgDMzbii5ymISVQ3TVy5/2vNopyy9ynRe/EdMiGD39mxwwu4OzAvE26uTMX84s0O0eVtarHji4G0QBvQMk9W+NfaXq1fri6VfrD2AeRGDXbNzumhR4TsU/bAysQkGHsnTh0jdkCW8ZRPVhPT6fpZM3sz5l7Fsuwr6pBQbM2Z0KSzhnv0L+C+jIpnWfzyxGJEkrvcYCpAtILM+N/Ff61URd+G/ztjzSql1vYc4WZZSoU5YlK5c+yA4+daXm7ZxrOM5yeJhXqOHoAJ1v9rON47t07u2W7U+T8vCBkTYOmQt4JoBmJECSOJjoKovQx2TLfBwMceHpS+lAQbJCp7jEwFr28qz6Zcwz/K5Yp0/Wgo1BVBpHeTvY+xhhtR/7WgQU+O4zZvYBI7tFSXgLyQvUETuDhSI9wgUjkJTfO9YBrEZKVTSHFpcTt1BPXssk5v8Z2YbeMQgYR7Ykg12xYgq/18GfOSGdNUflbvtcBjzdepz/ZItYd/IBICUZ0fqsUOPifmyXcZ4ecAEnJvoSj0zFlboqTDiXsBUKgA8LwGQwdPF2/Hj7MOXbhkvusxcyly0yLG5UVcF1QvWapBouClfuOzjQjQ== korisnik@DESKTOP-K1UG5OI"
